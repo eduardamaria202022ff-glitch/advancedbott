@@ -1,0 +1,7 @@
+<meta>
+    <info name="F1 Bot" type="script" />
+    <script src="server.lua" type="server" />
+    <export function="claCriado" type="server" />
+    <export function="claApagado" type="server" />
+    <aclrequest><right name="function.fetchRemote" access="true" /></aclrequest>
+</meta>
